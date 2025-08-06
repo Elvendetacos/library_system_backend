@@ -1,0 +1,5 @@
+package com.testrocket.library_system_rocket.persistance.model.enums;
+
+public enum LibraryRoles {
+    LIBRARIAN, STUDENT
+}
